@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://snapfit-resize-avi.modestmug2049.chatgpt.site/sitemap.xml

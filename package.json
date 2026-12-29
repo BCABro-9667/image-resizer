@@ -1,0 +1,14 @@
+{
+  "name": "imgresizer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IMGResizer photo and signature editor, source export of site version 15",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node scripts/server.mjs",
+    "dev": "node scripts/server.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/server.mjs --preview",
+    "test": "node --check public/app.js && node --check public/offline.js && node --check public/sw.js && node scripts/check.mjs"
+  }
+}

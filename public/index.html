@@ -1,0 +1,120 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Photo &amp; Signature Resizer in KB, cm and DPI | IMGResizer</title>
+<meta name="description" content="Resize photos and signatures for online forms. Set width and height in cm, choose DPI, crop your image and download a JPG under your KB limit in your browser.">
+<link rel="canonical" href="https://snapfit-resize-avi.modestmug2049.chatgpt.site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="IMGResizer">
+<meta property="og:title" content="IMGResizer | Photo and Signature Resizer">
+<meta property="og:description" content="Resize photos and signatures for online forms. Set width and height in cm, choose DPI, crop your image and download a JPG under your KB limit in your browser.">
+<meta property="og:url" content="https://snapfit-resize-avi.modestmug2049.chatgpt.site/">
+<meta name="theme-color" content="#ffffff">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="IMGResizer">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta property="og:image" content="https://snapfit-resize-avi.modestmug2049.chatgpt.site/og-imgresizer.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="IMGResizer photo and signature resizer with an illustrated portrait">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IMGResizer | Photo and Signature Resizer">
+<meta name="twitter:description" content="Resize photos and signatures in cm, DPI and KB, even offline.">
+<meta name="twitter:image" content="https://snapfit-resize-avi.modestmug2049.chatgpt.site/og-imgresizer.png">
+<meta name="twitter:image:alt" content="IMGResizer photo and signature resizer">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('snapfit-theme')||'light'}catch{}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "IMGResizer", "url": "https://snapfit-resize-avi.modestmug2049.chatgpt.site/", "description": "Resize photos and signatures for online forms. Set width and height in cm, choose DPI, crop your image and download a JPG under your KB limit in your browser.", "applicationCategory": "MultimediaApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript and HTML canvas", "author": {"@type": "Person", "name": "Avdhesh Kumar", "url": "https://avdheshkumar.me/"}}</script>
+<link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Instrument Sans";src:url("fonts/instrument-sans.woff2") format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Bricolage Grotesque";src:url("fonts/bricolage-grotesque.woff2") format("woff2");font-weight:200 800;font-display:swap}
+
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#191c35;font:16px "Instrument Sans",Arial,sans-serif;--v:#6744ed;--line:#e0e2ed;--mut:#69708a}header,.row,button,.field,summary{display:flex;align-items:center;gap:9px}header{height:72px;background:white;border-bottom:1px solid var(--line);padding:0 max(5%,calc(50% - 585px))}b.logo{font-size:24px;letter-spacing:-1px}.brand{background:var(--v);color:white;border-radius:11px;padding:7px;display:flex}.brand svg{width:24px;height:24px}svg{width:19px;height:19px;flex:none}.end{margin-left:auto}.privacy{font-size:14px;color:#525a73;border-right:1px solid var(--line);padding-right:22px;margin-right:6px}.privacy svg{color:#199878}button,summary{background:white;border:0;cursor:pointer;font:600 14px "Instrument Sans",Arial,sans-serif;color:inherit;border-radius:9px;justify-content:center;padding:9px}button:hover,summary:hover{background:#f0edff;color:var(--v)}h1{text-align:center;font-size:clamp(32px,4vw,44px);letter-spacing:-1.8px;margin:36px 0 9px}em{color:var(--v);font-style:normal}p{text-align:center;color:var(--mut);margin:0 14px 29px;line-height:1.5}main{max-width:1096px;padding:0 20px;margin:0 auto 40px;display:grid;grid-template-columns:1.04fr 1fr;gap:24px}section,dialog{background:white;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 5px 18px #20235c06}section{min-width:0;display:flex;flex-direction:column}h2{font-size:20px;letter-spacing:-.6px;margin:0 0 20px}h2 svg{color:var(--v);width:22px;height:22px}.reset{padding:4px;color:var(--mut);font-weight:500}.reset svg{width:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.choice{border:1.5px solid #dcdfea;height:60px;justify-content:start;padding:0 16px;font-size:16px;border-radius:12px}.choice svg{width:23px;height:23px}.choice:after{content:'';margin-left:auto;border:1.5px solid #cdd1df;border-radius:100%;width:16px;height:16px}.choice[aria-selected=true]{border-color:var(--v);background:#fff;color:var(--v);box-shadow:inset 0 0 0 .5px}
+#upload{margin:18px 0 21px;border:1.6px dashed #b7a7ff;background:#fff;height:119px;gap:18px;font-size:15px;text-align:left;overflow:hidden;border-radius:13px}#upload:hover{background:#f1edff}#upload svg{width:68px;height:65px}small{display:block;color:var(--mut);font-weight:400;font-size:13px;margin-top:7px}#fileText{min-width:0;overflow-wrap:anywhere}label,.label{font-weight:600;font-size:14px;display:block}.field,summary{margin-top:8px;height:46px;border-radius:10px;border:1px solid #d9ddea;padding:0 13px;font-size:15px;font-weight:400}.field:focus-within,details[open] summary{border-color:var(--v)}input{font:inherit;color:inherit;min-width:0;flex:1;width:100%;border:none;outline:none;background:transparent}.field span,summary span{color:var(--mut);font-size:14px}summary{justify-content:start}summary::-webkit-details-marker{display:none}summary svg{color:var(--mut)}details{position:relative;margin-bottom:20px}.list{position:absolute;top:100%;width:100%;padding:10px;background:white;border:1px solid var(--line);box-shadow:0 8px 30px #11123a20;border-radius:12px;z-index:4}.list .field{margin:0 0 6px}.list button{width:100%;justify-content:start;text-align:left}.list small{margin:0 0 0 auto}#options{max-height:205px;overflow:auto}
+#status{font:500 13px "Instrument Sans",Arial,sans-serif;letter-spacing:0;color:#138365;display:flex;align-items:center;gap:6px;background:#eafaf4;padding:5px 10px;border-radius:20px}#status:before{content:'';width:7px;height:7px;border-radius:50%;background:currentColor}
+#stage{position:relative;flex:1;min-height:278px;border-radius:13px;background:#fff;border:1px solid #eceef5;display:grid;place-items:center}#sample{position:absolute;top:12px;left:12px;font-size:12px;color:#596079;background:#fffffff2;border-radius:6px;padding:5px 8px;z-index:1}#frame{position:absolute;box-shadow:0 4px 15px #1e205126;border:3px solid white;box-sizing:content-box}canvas{display:block;width:100%;height:100%;cursor:move;touch-action:none}#frame.edit:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent 33%,#fff9 33% 33.6%,transparent 33.6% 66%,#fff9 66% 66.6%,transparent 66.6%),linear-gradient(transparent 33%,#fff9 33% 33.6%,transparent 33.6% 66%,#fff9 66% 66.6%,transparent 66.6%);pointer-events:none;outline:2px solid var(--v)}.bar{justify-content:center;margin:11px 0 16px;gap:6px}.bar button{color:#464d66}.bar button:hover,.bar button.active{background:#f1edff;color:var(--v)}.bar i{height:21px;border-left:1px solid var(--line);margin:0 6px}.stats{display:grid;grid-template-columns:1.3fr 1fr .7fr;gap:8px;border-top:1px solid var(--line);padding:18px 0 21px;font-size:15px}.stats div+div{padding-left:18px;border-left:1px solid var(--line)}.stats small{margin:0 0 7px}.primary{background:linear-gradient(110deg,#7351f9,#5c38e4);color:white;height:50px;font-size:16px;border-radius:11px}.primary:hover{background:#5230d3;color:white}button:disabled{opacity:.55;cursor:default}#error{color:#bc3541;font-size:14px;margin-bottom:10px}#error:empty{display:none}dialog{max-width:min(92%,460px);line-height:1.6;color:inherit}dialog::backdrop{background:#16173066}dialog button{width:100%}
+@media(max-width:860px){main{max-width:570px;grid-template-columns:1fr}header{height:62px}.privacy{display:none}header button{margin-left:auto}h1{margin-top:26px}p{margin-bottom:20px;font-size:15px}}
+@media(max-width:500px){main{padding:0 12px;gap:16px}section{padding:17px}.grid{gap:12px}.choice{padding:0 9px;gap:6px;font-size:14px}#upload{gap:8px;font-size:14px}#upload svg{width:50px}summary{font-size:14px;gap:6px}summary span{font-size:12px}.bar{gap:0}.stats div+div{padding-left:8px}.stats{font-size:14px}.list button{flex-wrap:wrap}.list small{margin:0}.field{padding:0 10px}}
+main{margin-bottom:24px}
+footer{text-align:center;padding:0 14px 26px;color:var(--mut);font-size:14px;line-height:1.6}
+footer a{color:var(--v);font-weight:600;text-decoration:none;white-space:nowrap}
+footer a:hover,footer a:focus-visible{text-decoration:underline}
+label.ratio{display:flex;align-items:center;gap:9px;margin-top:16px;cursor:pointer;width:fit-content;font-weight:500;color:#464d66}
+.ratio input{flex:none;width:18px;height:18px;margin:0;accent-color:var(--v);cursor:pointer;outline:revert}
+h1,h2,.logo{font-family:"Bricolage Grotesque",Arial,sans-serif;font-weight:700}
+.field,input,summary,.stats,.guide table{font-variant-numeric:tabular-nums lining-nums}
+.field,.field input,#presets summary,#presets .list{border-radius:0}
+</style>
+<link rel="stylesheet" href="guide.css">
+<link rel="stylesheet" href="appearance.css">
+<header><a class="row home-link" href="/" aria-label="IMGResizer home"><img src="icon-192.png" width="42" height="42" alt=""><b class="logo">IMG<em>Resizer</em></b></a>
+<button id="appearance" aria-label="Switch to dark mode"><svg class="moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7.5 7.5 0 0 0 10 10Z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg></button>
+</header>
+<h1>Image <em>Resizer</em></h1><p>Crop, rotate and resize photos and signatures for your application forms.</p>
+<main id="resizer"><section>
+<h2 class="row" data-i="settings">Resize settings<button class="reset end" data-i="reset" id="reset">Reset</button></h2>
+<div class="tabs" role="tablist" aria-label="Image type"><button class="choice" role="tab" aria-controls="tabFields" data-i="photo" id="photo" aria-selected="true">Photo</button><button class="choice" role="tab" aria-controls="tabFields" data-i="pen" id="signature" aria-selected="false">Signature</button></div>
+<div id="tabFields" role="tabpanel" aria-labelledby="photo"><input type="file" id="file" accept="image/jpeg,image/png,image/webp" hidden>
+<button id="upload"><svg viewBox="0 0 80 70"><g transform="rotate(-13 34 34)"><rect x="8" y="10" width="54" height="47" rx="8" fill="#bbaaff"/></g><g transform="rotate(7 40 36)"><rect x="16" y="13" width="54" height="46" rx="8" fill="#e5dfff" stroke="white" stroke-width="3"/><circle cx="32" cy="27" r="5" fill="#977fff"/><path d="M19 48L33 35Q35 33 38 36L43 40 53 28Q56 25 59 29L67 39V51Q67 56 62 56H24Q19 56 19 51" fill="#8063f8"/></g><circle cx="63" cy="51" r="14" fill="#633bef" stroke="white" stroke-width="3"/><path d="M63 57V45m-5 5 5-5 5 5" stroke="white" fill="none" stroke-width="2.4" stroke-linecap="round"/></svg><span id="fileText"></span></button>
+<div class="label">Size preset</div><details id="presets"><summary><strong id="presetName"></strong><span id="spec"></span><div class="end row" data-i="down"></div></summary><div class="list"><div class="field" data-i="search"><input id="query" placeholder="Search presets" aria-label="Search presets"></div><div id="options"></div></div></details>
+<div class="grid" id="fields"></div>
+<label class="ratio"><input id="ratioLock" type="checkbox" autocomplete="off">Keep aspect ratio</label></div>
+</section><section>
+<h2 class="row" data-i="eye">Preview</h2>
+<div id="stage"><span id="sample">Sample photo</span><div id="frame"><canvas id="pic"></canvas></div></div>
+<div class="row bar"><button data-i="crop" id="crop">Crop</button><i></i><button data-i="left" title="Rotate left" id="left"></button><button data-i="right" title="Rotate right" id="right"></button><i></i><button data-i="minus" title="Zoom out" id="minus"></button><button data-i="plus" title="Zoom in" id="plus"></button><button data-i="fit" title="Fit entire image" id="fit"></button></div>
+<div class="stats"><div><small>Dimensions</small><b id="dims"></b></div><div><small>File size</small><b id="bytes"></b></div><div><small>Format</small><b>JPG</b></div></div>
+<div id="error" role="alert"></div><button class="primary" data-i="download" id="download">Download image</button>
+</section></main>
+<div id="uploadToast" role="status" aria-live="polite" aria-atomic="true"></div>
+<div id="recentPanel" hidden>
+<div class="row"><h2>Recent downloads</h2><button id="clearRecent" class="end">Clear all</button></div>
+<small id="recentHint"></small>
+<div id="recentList" aria-live="polite"></div>
+</div>
+<div class="guide">
+<nav aria-label="Resizing guide"><strong>On this page</strong><a href="#guide">How to resize</a><a href="#sizes">Photo and signature sizes</a><a href="#pixels">Convert cm to pixels</a><a href="#faq">Frequently asked questions</a><a href="#resizer">Back to the resizer ↑</a></nav>
+<article>
+<h2 id="guide">How to resize a photo or signature for an online form</h2>
+<p>Start with the upload instructions on your form. A requirement such as “3.5 × 4.5 cm, 300 DPI, up to 100 KB” gives you three settings to check before you download.</p>
+<ol>
+<li><b>Choose Photo or Signature.</b> Upload a JPG, PNG or WebP. For a handwritten signature, use dark ink on plain white paper and photograph it straight on in even light.</li>
+<li><b>Set the dimensions.</b> Choose a size preset or select a shared unit beside either dimension and enter your width and height in pixels (px), centimetres (cm), millimetres (mm) or inches (in). Leave Keep aspect ratio unchecked when the form specifies both measurements.</li>
+<li><b>Enter the DPI and KB limit.</b> For the example above, enter 300 under Resolution and 100 under Max file size. The preview should show 413 × 531 px.</li>
+<li><b>Check the crop and download.</b> Keep your face centred or the full signature in view. Check the actual file size, then select Download image to save your JPG.</li>
+</ol>
+<h2 id="sizes">Photo and signature size chart</h2>
+<p>Select a name to apply its settings in the editor. These are examples. Check the latest application notice for the exact requirements, including for UP Police recruitment.</p>
+<table aria-label="Example image sizes and file limits"><thead><tr><th>Preset</th><th>Width × height</th><th>Resolution</th><th>Output</th><th>Max size</th></tr></thead><tbody><tr><th scope="row"><button data-example="0-0" aria-label="Apply UP Police Photo preset">UP Police Photo</button></th><td>2.5 × 4.5 cm</td><td>200 DPI</td><td>197 × 354 px</td><td>300 KB</td></tr>
+<tr><th scope="row"><button data-example="0-1" aria-label="Apply Passport size preset">Passport size</button></th><td>3.5 × 4.5 cm</td><td>300 DPI</td><td>413 × 531 px</td><td>100 KB</td></tr>
+<tr><th scope="row"><button data-example="0-2" aria-label="Apply Square photo preset">Square photo</button></th><td>5.08 × 5.08 cm</td><td>300 DPI</td><td>600 × 600 px</td><td>250 KB</td></tr>
+<tr><th scope="row"><button data-example="0-3" aria-label="Apply ID photo preset">ID photo</button></th><td>3 × 4 cm</td><td>200 DPI</td><td>236 × 315 px</td><td>50 KB</td></tr>
+<tr><th scope="row"><button data-example="1-0" aria-label="Apply Standard signature preset">Standard signature</button></th><td>6 × 2 cm</td><td>200 DPI</td><td>472 × 157 px</td><td>50 KB</td></tr>
+<tr><th scope="row"><button data-example="1-1" aria-label="Apply Compact signature preset">Compact signature</button></th><td>4 × 2 cm</td><td>200 DPI</td><td>315 × 157 px</td><td>20 KB</td></tr>
+<tr><th scope="row"><button data-example="1-2" aria-label="Apply Wide signature preset">Wide signature</button></th><td>7 × 2 cm</td><td>300 DPI</td><td>827 × 236 px</td><td>100 KB</td></tr>
+</tbody></table>
+<h2 id="pixels">How to convert centimetres to pixels</h2>
+<p>Multiply each measurement in centimetres by the DPI, divide by 2.54 and round to the nearest whole pixel. A 2.5 × 4.5 cm photo at 200 DPI comes to <b>197 × 354 pixels</b>.</p>
+<p>Changing DPI changes the pixel count for a fixed print size. If your form requires specific pixel dimensions and your file is too large, try lowering Max file size first. That lets you compress the JPG while keeping the required dimensions.</p>
+<h2 id="faq">Frequently asked questions</h2>
+<details><summary>How can I resize a signature to under 20 KB?</summary><p>Choose Signature and apply Compact signature. It starts at 4 × 2 cm and 200 DPI. If your form requires different measurements, change those fields and keep Max file size at 20 KB. Zoom in enough to make thin strokes readable without cutting off either end.</p></details>
+<details><summary>Why is my JPG smaller than the KB value I entered?</summary><p>Max file size sets a ceiling. For a 50 KB limit, a 32 KB JPG is a valid result. If the application also sets a minimum, check the downloaded size against both limits. IMGResizer does not add padding to reach an exact file size.</p></details>
+<details><summary>Can I resize a photo without stretching my face?</summary><p>Yes. IMGResizer keeps the original image proportions when drawing the photo. Drag to reposition it or choose Fit entire image to include the edges with white margins. Keep aspect ratio links the current output width and height when you edit them.</p></details>
+<details><summary>How do I enter a size given in pixels?</summary><p>Select px beside Width or Height. Both fields switch to pixels together. For a 600 × 600 px photo, enter 600 in both fields. Changing DPI keeps those pixel dimensions fixed. Check the pixel count in the preview before downloading.</p></details>
+<details><summary>Why does IMGResizer show a size error when I enter 555?</summary><p>Presets start in centimetres. At 200 DPI, 555 cm would be 43,701 pixels wide. If you meant 555 pixels, choose px first and then type 555. IMGResizer supports up to 8,192 pixels per side and 16 million pixels in total.</p></details>
+<details><summary>Can I convert a PNG or WebP signature to JPG?</summary><p>Yes. Upload a PNG, WebP or JPG and download the resized image as a JPG. Transparent areas become white, so check that light ink is still visible.</p></details>
+<details><summary>Are my photos and signatures uploaded to a server?</summary><p>IMGResizer processes the selected images in your browser. The editor does not send your image files to a server. Recent downloads keeps up to six finished JPEGs in this browser when storage is available. Use Clear all to remove those copies. Files already downloaded to your device stay in your downloads folder.</p></details>
+<details><summary>What should I check if an application rejects my photo?</summary><p>Compare the downloaded JPG with the current form instructions. Check width before height, pixel dimensions, minimum and maximum KB, and any background or framing rules. If the photo meets the size limit but looks blurry, start with a clearer original rather than a screenshot.</p></details>
+</article></div>
+<footer><button id="install">Install IMGResizer</button>All rights reserved © <a href="https://avdheshkumar.me/" target="_blank" rel="noopener noreferrer">Avdhesh Kumar</a> <span id="copyrightYear"></span></footer>
+
+<dialog id="installInfo" aria-labelledby="installTitle"><h2 id="installTitle">Use IMGResizer offline</h2>
+<p id="offlineState" role="status">Preparing offline files. Stay connected until this device is ready.</p>
+<p><b>Android or desktop</b><br>Use Install app if offered, or look for Install or Add to Home screen in your browser menu.</p>
+<p><b>iPhone or iPad</b><br>In Safari, tap Share, then Add to Home Screen. Open the installed app once while online.</p>
+<p>IMGResizer saves the editor on your device. Download your work before closing the app.</p>
+<div class="row"><button onclick="installInfo.close()">Close</button><button class="primary" id="installAction">Got it</button></div></dialog>
+<script src="offline.js"></script><script src="app.js"></script></html>

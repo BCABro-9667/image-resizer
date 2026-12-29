@@ -1,0 +1,53 @@
+body{--v:#603fe1;--line:#e3e3e9;--mut:#656773;background:#f7f7f9;color:#20212b;font:15px system-ui,sans-serif}
+button,summary,input{font-family:inherit}
+header{height:68px;padding:0 max(3%,calc(50% - 558px));gap:10px}
+.brand{border-radius:9px;padding:6px}
+.logo{font-weight:750}
+h1{font-size:15px;letter-spacing:-.3px;font-weight:500;color:var(--mut);margin:0 0 0 10px;padding-left:20px;border-left:1px solid var(--line)}
+.privacy{font-size:13px}
+header button{font-size:13px}
+main{width:94%;max-width:1116px;margin:clamp(20px,5vh,58px) auto 22px;padding:0;grid-template-columns:minmax(0,1fr) clamp(366px,36%,404px);gap:0;border-radius:16px;box-shadow:0 4px 18px #18162708;border:1px solid #dbdce3;background:white}
+section{padding:0;border:none;box-shadow:none;border-radius:inherit}
+.workspace{grid-area:1/1;border-radius:15px 0 0 15px;overflow:hidden}
+.surface{flex:1;display:flex;flex-direction:column;align-items:center;background:radial-gradient(circle,#d6d6e0 .9px,transparent 1px) 0 0/16px 16px,#f1f2f6;padding:20px}
+.caption{align-self:flex-start;height:24px;color:#626371;font-size:12px;font-weight:500}
+#sample{position:static;color:inherit;background:#ffffffde;border:1px solid var(--line)}
+#stage{width:100%;background:none;border:none;min-height:312px}
+#frame{border:0;box-shadow:0 0 0 1px #18173412,0 5px 14px #1918381a}
+#frame span{position:absolute;white-space:nowrap;font-size:12px;color:#555666;background:#f1f2f6;line-height:18px;padding:0 5px;pointer-events:none}
+#across{left:50%;transform:translateX(-50%);top:-24px}
+#along{left:calc(100% + 16px);top:50%;transform:translate(-50%,-50%) rotate(90deg)}
+.bar{margin:12px 0 3px;background:white;border:1px solid #dedfe6;box-shadow:0 3px 8px #1b1c340e;border-radius:12px;padding:5px;gap:2px}
+.bar button{font-weight:500;color:#30313d;height:36px;border-radius:7px}
+.bar output{font-size:12px;min-width:40px;text-align:center;font-variant-numeric:tabular-nums}
+.stats{padding:18px 0;font-size:14px;grid-template-columns:1.25fr 1fr 1fr;text-align:center;gap:0}
+.stats div+div{padding:0}.stats small{font-size:12px;margin-bottom:4px}.stats b{font-weight:600}
+.settings{padding:25px 28px;border-left:1px solid var(--line);border-radius:0 15px 15px 0}
+h2{font-size:21px;margin-bottom:18px}.reset{font-size:13px;gap:6px}
+.settings>.grid:first-of-type{background:#f0f0f4;padding:4px;gap:4px;border-radius:10px}
+.choice{justify-content:center;height:38px;font-size:14px;color:var(--mut);border:none;background:transparent;border-radius:7px;padding:0 6px}
+.choice svg{width:19px;height:19px}.choice:after{display:none}
+.choice[aria-pressed=true]{background:white;box-shadow:0 1px 4px #11112624}
+#upload{height:86px;margin:16px 0 22px;gap:13px;border:1px dashed #b5a8ec;background:#faf9ff;border-radius:9px;font-weight:450;font-size:14px}
+#upload svg{width:23px;height:23px;color:var(--v)}#upload em{font-weight:650}small{font-size:12px;margin-top:4px}
+label,.label{font-size:13px;font-weight:550}
+.field,summary{height:42px;border-radius:8px;margin-top:6px;border-color:#d8d9e0;font-size:14px;box-shadow:0 1px 2px #17143305}
+summary{height:46px;gap:5px}summary strong{font-weight:500}summary span{display:none}.field span{font-size:13px}
+details{margin-bottom:16px}
+#fields{gap:15px 14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.field:focus-within,details[open] summary{box-shadow:0 0 0 3px #603fe115}
+label.ratio{font-weight:400;margin:15px 0 22px}.ratio input{width:16px;height:16px}
+.primary{background:var(--v);border-radius:9px;font-size:15px;height:46px;margin-top:auto}
+footer{font-size:13px}
+@media(max-width:860px){
+main{max-width:560px;grid-template-columns:100%;margin-top:16px}
+.workspace,.settings{border-radius:0}.workspace{border-radius:15px 15px 0 0}
+.settings{border:0;border-top:1px solid var(--line);padding:18px 20px;border-radius:0 0 15px 15px}
+.surface{padding:10px}.caption{height:20px}#stage{min-height:clamp(210px,32vh,320px)}
+.bar{margin:4px 0;gap:0;padding:3px}.bar i{margin:0 3px}.bar button{padding:7px}
+.stats{padding:10px 0;font-size:13px}.stats small{margin:0}
+h2{margin-bottom:12px;font-size:18px}#upload{margin:12px 0 16px;height:72px}
+header{height:58px}.field input{font-size:16px}
+}
+@media(max-width:520px){h1{display:none}.bar button{padding:6px}.bar i{margin:0 1px}.bar output{min-width:34px}.bar{max-width:100%}#sample{font-size:10px}.settings{padding:16px}.brand svg{width:20px;height:20px}}
+@media(max-width:360px){.bar output{display:none}.bar button{font-size:12px}.stats{font-size:12px}}
